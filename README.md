@@ -3,7 +3,7 @@
 Aplikasi web untuk mengenali 6 jenis sampah: cardboard, glass, metal,
 paper, plastic, dan trash.
 
-**Demo:** [link Streamlit]
+**Demo:** https://klasifikasi-sampah-hbab8woayxujbfiv8tegzw.streamlit.app/
 
 ![Demo](assets/demo.png)
 
